@@ -1,0 +1,93 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	font-family: "Work Sans", sans-serif;
+}
+
+h4{
+	font-weight: lighter;
+}
+
+header{
+	display: flex;
+	padding: 20px;
+	align-items: center;
+	justify-content: space-between;
+	
+}
+
+body{
+	background-color: #FAF7F3;
+	
+}
+#introContainer{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	
+	height: 40vh;
+}
+#container{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	
+	
+}
+
+#generateContainer{
+	display: flex;
+	align-items: center;	
+}
+
+#sliderContainer{
+	padding-top: 20px;
+	
+	display: flex;
+	width: 50vw;
+	gap: 5px;
+	
+}
+
+#sliderContainer input[type="range"] {
+    width: 100%; /* will stretch to container width */
+	gap: 5px;
+	
+}
+
+
+#checkboxContainer{
+	display: flex;
+	width: 90%;
+	
+	justify-content: space-evenly;
+	gap: 20px;
+	
+
+}
+
+#emailContainer{
+	
+	padding: 20px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 5px;
+
+	
+}
+.textField{
+	border-radius: 5px;
+	height: 20px;
+	outline: none;
+	
+	
+}
+button{
+	height: 25px;
+	border-radius: 5px;
+	
+}
+

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<Title> Password Generator </Title>
+	<link rel= "stylesheet" href = "style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>	
+	<header>
+		<div>
+			<h5>Password Generator</h5>
+		</div>
+		
+		<div>
+			<h5>&copy Crit_999</h5>
+		</div>
+	</header>
+		<hr>
+<body>
+	<div id = "introContainer"> 
+		<h1> GENERATE YOUR PASSWORD !</h1>	
+		<h4> Make life easier and better !</h4>
+	</div>
+	
+	<div id = "container">
+		<div id = "generateContainer">
+		<form action ="/" method = "post">
+		<input type="text" name = "generatePassword" th:value = "${generatedPassword}" readonly class = "textField" placeholder=" Generated Password" >
+		
+		<button type = "submit">Generate</button>
+		</div>
+		<div id = "sliderContainer">
+			<input type = "range" id = "slider" name = "range" min = 1 max = 50>
+			<h5 id = "sliderValue">0</h5>
+		</div>
+		
+		<br>
+		<div id ="checkboxContainer">
+			<input type = "checkbox" id = "letter" name = "letter" value = "true">
+			<label for = "letter"> Letters </label>
+			
+			<input type = "checkbox" id = "uppercase" name = "uppercase" value = "true" >
+			<label for = "uppercase"> Casing </label>
+			
+			<br>
+			
+			<input type = "checkbox" id = "specialC" name = "specialC" value = "true">
+			<label for = "specialC"> Special Characters </label>
+			
+			<input type = "checkbox" id = "number" name = "number" value = "true" >
+			<label for = "number"> Numbers </label>
+		
+		</div>
+	</div>
+	
+	
+	<div id = "emailContainer">
+			
+		
+		<label> Email: </label>
+		<input type = "email" id = "txtemail" name= "txtemail" class ="textField" placeholder=" Send to email" >
+		</form>
+	
+	</div>
+		
+</body>
+	
+
+<script src = "index.js"></script>
+</html>
